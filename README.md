@@ -1,2 +1,7 @@
-# resale-calculator-releases
-Public Windows downloads for Resale Calculator
+# Калькулятор перепродажи для Windows
+
+[Скачать десктопное приложение](https://github.com/Hilwip/resale-calculator-releases/releases/latest)
+
+Калькулятор прибыли с графиком и журналом закупок, продаж и расходов. Приложение хранит записи локально на компьютере.
+
+Скачайте файл для Windows x64 из раздела Assets и запустите его. Портативная сборка открывается в своём окне.
